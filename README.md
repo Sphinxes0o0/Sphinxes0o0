@@ -7,6 +7,6 @@
     - eBPF
   - Rust / C / C++ / Python
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Sphinxes0o0&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](./profile/top-langs.svg)](https://github.com/anuraghazra/github-readme-stats)
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sphinxes0o0&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Sphinx's GitHub stats](./profile/stats.svg)](https://github.com/anuraghazra/github-readme-stats)
